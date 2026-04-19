@@ -1,0 +1,4 @@
+# DM-Agent
+
+## Purpose
+This project is intended to provide generative AI skills and Agents to help fulfill the role of a Dungeon Master for the Dungeons & Dragons table top role playing game. The project is in early stages, but the goal is to have a fully functional DM-Agent that can run a D&D campaign with minimal input from the players. The DM-Agent will be able to interact with players and facilitate a gaming session, given provided campaign content.  It will manage the environment, NPCs, and events, as well as manage combat and other game mechanics. The project is open source and contributions are welcome!
